@@ -1,0 +1,20 @@
+{
+  "name": "verifiableplanformat",
+  "package": "verifiableplanformat",
+  "version": "1.0.0",
+  "title": "مكتبة verifiableplanformat — مكتبة vpf للغة APL للغة APL",
+  "description": "مكتبة vpf للغة APL. كلمات عربية للغة APL تلف حزمة vpf.",
+  "entry": "verifiableplanformat_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "verifiableplanformat"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "verifiableplanformat"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-verifiableplanformat"
+}
